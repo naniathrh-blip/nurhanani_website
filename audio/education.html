@@ -1,0 +1,395 @@
+<html>
+    <head>
+        <title>Education</title>
+    </head>
+     <link rel="stylesheet" href="style.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+        h4{
+            text-align: justify;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+         /* ── Section Title ── */
+        .section-title {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+ 
+        .section-title h2 {
+            font-size: 16px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #8b1a4a;
+            font-family: Arial, sans-serif;
+        }
+ 
+        .section-title h2::before,
+        .section-title h2::after {
+            content: ' ── ';
+            color: #e8a0b0;
+        }
+
+         /* ── Education Cards ── */
+        .edu-card {
+            display: flex;
+            gap: 36px;
+            align-items: flex-start;
+            max-width: 1050px;
+            margin: 36px auto;
+            padding: 30px 36px;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 18px rgba(139,26,74,0.10);
+            border-left: 6px solid #c0395e;
+        }
+ 
+        /* alternate: image right for even cards */
+        .edu-card.reverse {
+            flex-direction: row-reverse;
+            border-left: none;
+            border-right: 6px solid #c0395e;
+        }
+ 
+        /* Icon + level label */
+        .edu-level {
+            flex: 0 0 220px;
+            text-align: center;
+        }
+ 
+        .edu-level {
+            font-size: 48px;
+            display: block;
+            margin-bottom: 8px;
+        }
+ 
+        /* Photos grid */
+        .edu-photos {
+            display: flex;
+            gap: 6px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+ 
+        .edu-photos a img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #f0d0dc;
+            transition: transform 0.2s;
+        }
+ 
+        .edu-photos a img:hover {
+            transform: scale(1.08);
+            border-color: #c0395e;
+        }
+ 
+        /* Text side */
+        .edu-text {
+            flex: 1;
+        }
+ 
+        .edu-text .school-name {
+            font-size: 15px;
+            font-weight: bold;
+            color: #8b1a4a;
+            font-family: Arial, sans-serif;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+ 
+        .edu-text p {
+            font-size: 14px;
+            line-height: 3.0;
+            color: #4a4a4a;
+            text-align: justify;
+            font-family: Arial, sans-serif;
+        }
+
+         /* ── Skills & Experiences Section ── */
+        .skills-section {
+            max-width: 1050px;
+            margin: 36px auto;
+            padding: 0 20px;
+        }
+ 
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 20px;
+        }
+ 
+        .skills-box {
+            background: #fff;
+            border-radius: 14px;
+            padding: 26px 28px;
+            box-shadow: 0 4px 16px rgba(139,26,74,0.10);
+        }
+ 
+        .skills-box h3 {
+            font-size: 15px;
+            color: #8b1a4a;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-family: Arial, sans-serif;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0d0dc;
+        }
+ 
+        /* Skill bars */
+        .skill-item {
+            margin-bottom: 14px;
+        }
+ 
+        .skill-item .skill-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            font-family: Arial, sans-serif;
+            color: #4a4a4a;
+            margin-bottom: 5px;
+        }
+ 
+        .skill-bar {
+            background: #f0d0dc;
+            border-radius: 10px;
+            height: 10px;
+            overflow: hidden;
+        }
+ 
+        .skill-fill {
+            height: 100%;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #8b1a4a, #e8607a);
+        }
+ 
+        /* Experience timeline */
+        .exp-item {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 18px;
+            align-items: flex-start;
+        }
+ 
+        .exp-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #c0395e;
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+ 
+        .exp-content .exp-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #8b1a4a;
+            font-family: Arial, sans-serif;
+        }
+ 
+        .exp-content .exp-place {
+            font-size: 12px;
+            color: #888;
+            font-family: Arial, sans-serif;
+            margin-top: 2px;
+        }
+ 
+        .exp-content .exp-desc {
+            font-size: 13px;
+            color: #4a4a4a;
+            font-family: Arial, sans-serif;
+            margin-top: 4px;
+            line-height: 1.6;
+        }
+ 
+ 
+        /* Responsive */
+        @media (max-width: 768px) {
+            .edu-card, .edu-card.reverse { flex-direction: column; }
+            .skills-grid { grid-template-columns: 1fr; }
+        }
+        /*Education Table*/
+            table
+           {
+            width:100%; 
+            border-collapse:collapse; 
+            font-family:Arial,sans-serif; 
+            font-size:14px
+           }
+
+           th
+           {
+            padding:10px 14px; 
+            text-align:left; 
+            border:1px solid #f0d0dc
+           }
+
+           td
+           {
+            padding:10px 14px; 
+            border:1px solid #f0d0dc; 
+            color:#4a4a4a
+           }
+    </style>
+    <body>
+        <a name="top"></a>
+
+        <nav>
+            <ul>
+                <li><a href="home.html" target="_blank">&#127969;Home</a></li>
+                <li><a href="biodata.html" target="_blank">&#129493;About Me</a></li>
+                <li><a href="education.html" target="_self">&#128214;Educations</a></li>
+                <li><a href="friend.html" target="_blank">&#128109;Friends</a></li>
+                <li><a href="gallery.html" target="_blank">&#128248;Gallery</a></li>
+                <li><a href="placed.html" target="_blank">&#9978;Place</a></li>
+            </ul>
+        </nav>
+
+        <div class="header">
+        <h1><font face="Times New Roman"><span style="font-size: 50px;">&#128218;</span> Education Level<span style="font-size: 50px;">&#128218;</span></font></a></h1>
+        <p>"Sucess begin with the willingness to learn"</p>
+        </div>
+
+        <div class="section-title"><h2>My Education Journey</h2></div>
+
+       
+        <div class="edu-card">
+        <div class="edu-level">
+            
+            <font  size="5" color="#8b1a4a" face="Times New Roman"><span style='font-size:50%;'>&#128393;</span>Primary Level<span style='font-size:50%;'>&#128393;</span></font>
+            <br>
+            <div class="edu-photos">
+            <a href="pictures/sjkc .jpeg"><img src="pictures/sjkc .jpeg" alt="Primary School"></a> 
+            <a href="pictures/sjkc 2.jpeg"><img src="pictures/sjkc 2.jpeg" alt="Primary School"></a> 
+            <a href="pictures/sjkc 3.jpeg"><img src="pictures/sjkc 3.jpeg" alt="Primary School"></a> 
+            </div>
+            </div> 
+            <div class="edu-text">
+            <p class="school-name">&#127979 SJK(C) PEI HWA PEDAS &nbsp;|&nbsp;2012-2017 </p>
+            <p><h4><font face="Arial"> 7 years old until 12 years old, my parents sent me to learn mandarin at school.
+            <b>SJK(C)PEI HWA PEDAS</b> was my first school. At there, I gain a lot of knowledge and 
+            learning different language other than malay and english which is mandarin. In addtion, 
+            I also make friends from different races like chinese and indian. 6 years in that school, 
+            I can ensure that everything is learning process. I am not one of the smart students in
+            class, but I just push my self to learn and never give up eventhough mandarin is vey
+            hard to learn. As the saying goes, "Where there's a will, there's a way".</font></h4></p></div>
+          </div> 
+    
+            
+        <div class="edu-card">
+        <div class="edu-level">
+
+            <font size="5" color="#8b1a4a" face="Times New Roman"><span style='font-size:50%;'>&#128394;</span>Secondary Level<span style='font-size:50%;'>&#128394;</span></font>
+            <br>
+            <div class="edu-photos">
+            <a href="pictures/smk 2.jpeg"><img src="pictures/smk 2.jpeg" alt="Secondary School"></a>
+            <a href="pictures/smk 1.jpeg"><img src="pictures/smk 1.jpeg" alt="Secondary School"></a> 
+            <a href="pictures/smk 3.jpeg"><img src="pictures/smk 3.jpeg" alt="Secondary School"></a>
+            </div>
+            </div> 
+            <div class="edu-text">
+            <p class="school-name">&#127979 SMK PEDAS &nbsp;|&nbsp;2018-2022</p>
+            <p><h4><font face="Arial"><b>SMK PEDAS (SMKP)</b> is the school that I completed my secondary school. At this level of education, 
+            I do learn how to become more discipline and handle my stress while handling schoolwork.
+            Besides, I get a lot of friends and they become my bestfriend until now. Other than that,
+            I also developed my confidence when talking in front of the others, as I served as a 
+            prefect and was responsible become an emcee for everyday assembly. This experinece really
+            improve my social skills and helped me to control my nervousness. When I am 17 years old,
+            SPM is the important exam that I should take to determine my future and open opportunities
+            for me to further my studies and achieve my career goals.</font></h4></div>
+        </div>
+        
+
+        <div class="edu-card">
+        <div class="edu-level">
+            
+            <font size="5" color="#8b1a4a" face="Times New Roman"><span style='font-size:50%;'>&#128187;</span>Diploma Level<span style='font-size:50%;'>&#128187;</span></font>
+            <br>
+            <div class="edu-photos">
+            <a href="pictures/diploma 6.jpeg"><img src="pictures/diploma 6.jpeg" alt="Diploma"></a> 
+            <a href="pictures/diploma4 (1).jpg"><img src="pictures/diploma4 (1).jpg" alt="Diploma"></a> 
+            <a href="pictures/diploma5 (1).jpg"><img src="pictures/diploma5 (1).jpg" alt="Diploma"></a>
+            </div>
+            </div>
+            <div class="edu-text">
+            <p class="school-name">&#127979 UiTM REMBAU &nbsp;|&nbsp;2024-2026</p>
+            <p><h4><font face="Arial">Diploma era is that I learn how to become independent and emotionally intelligent (EQ).
+            During this stage, I further my studies at <b>UNIVERISITI TEKNOLOGI MARA (UiTM) Rembau</b> as a 
+            Diploma in Information Management (IM110) student. It takes two and half of years to finish
+            my studies diploma students. Now, I am a part 5 student who is expected  finish my diploma era
+            in August 2026. I have been experienced different kind of challenges in my diploma journey that
+            make me become more stronger and more resilient in facing future obstacles. In this learning phase,
+            I learned to be patient and mature myself to face all the challenges or obstacles that I will go
+            through in the world of work one day.</font></h4></div>
+        </div>
+
+        <div class="section-title"><h2>SKILLS AND EXPERIENCES</h2></div>
+
+        <div style="max-width:1050px; margin: 0 auto 40px; padding: 0 20px; display: flex; gap: 24px; flex-wrap: wrap;">
+
+        <div style="flex:1; min-width:280px; background:#fff;  border-radius:14px; padding:26px 28px; box-shadow:0 4px 16px rgba(139,26,74,0.10);">
+        <h3 style="font-size: 15px;color: #8b1a4a;letter-spacing: 3px;text-transform: uppercase;font-family: Arial, sans-serif;
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #f0d0dc;">My Skills</h3>
+        <ul style="font-family:Arial,sans-serif; font-size:14px; color:#4a4a4a; line-height:2; padding-left:20px;">
+            <li>Communication Skills</li>
+            <li>Microsoft Excel</li>
+            <li>Adobe Premiere Pro</li>
+            <li>HTML; CSS</li>
+            <li>Microsoft PowerPoint</li>
+            <li>Canva</li>
+        </ul>
+        </div>
+
+        <div style="flex:2; min-width:320px; background:#fff; border-radius:14px; padding:26px 28px; box-shadow:0 4px 16px rgba(139,26,74,0.10);">
+        <h3 style="font-size: 15px;color: #8b1a4a;letter-spacing: 3px;text-transform: uppercase;font-family: Arial, sans-serif;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #f0d0dc;">My Experiences</h3>
+        <table >
+            <tr style="background: linear-gradient(135deg,#8b1a4a,#c0395e); color:white;">
+                <th>Experience</th>
+                <th>Place</th>
+                <th>Year</th>
+            </tr>
+
+            <tr style="background: #fff5f8;">
+                <td>Industrial Training (Internship)</td>
+                <td>Jabatan Kesihatan Negeri, Negeri Sembilan</td>
+                <td>2026</td>
+            </tr>
+
+            <tr style="background:#fdf6f0;">
+                <td>Baby Sitter</td>
+                <td>Taman Sedia Raja, Rembau</td>
+                <td>2024-2025</td>
+            </tr>
+
+            <tr style="background:#fff5f8;">
+                <td>Web Development Project</td>
+                <td>UiTM Rembau</td>
+                <td>2026</td>
+            </tr>
+        </table>
+        </div>
+        </div> 
+            <div class="back-top">
+                <a href="#top">&#8673; Back to Top</a>
+            </div>
+            
+            <footer>
+                &copy; EDUCATION, SKILLS & EXPERIENCES &nbsp;|&nbsp; ALWAYS LEARNING &#9825
+            </footer>
+    </body>
+</html>

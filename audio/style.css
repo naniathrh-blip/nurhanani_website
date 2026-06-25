@@ -1,0 +1,123 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+        body {
+            font-family: 'Georgia', serif;
+            background-color: pink;
+            color: #3a3a3a;
+        }
+ 
+        /* ── Header ── */
+        .header {
+            background-image: url(pictures/background.jpg);
+            padding: 50px 20px 35px;
+            text-align: center;
+        }
+ 
+        .header h1 {
+            font-size: 80px;
+            color: #fff;
+            letter-spacing: 8px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+ 
+        .header p {
+            font-size: 20px;
+            color: rgb(255, 68, 99);
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+      /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            background-image: url(pictures/background.jpg);
+            color: palevioletred;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+
+
+a:link
+     {color: maroon;
+     text-decoration: none;
+     text-align: center;
+     font-family: Verdana, Geneva, Tahoma, sans-serif;}
+     
+
+a:visited
+      {color: plum;
+      text-decoration: none;
+      text-align: center;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;}
+
+a:hover
+      {color: teal;
+      text-decoration: underline;
+      text-align: center;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+
+a:active
+      {color: indigo;
+      text-decoration: overline;
+      text-align: center;}
+
+ /* Back to top */
+        .back-top {
+            text-align: center;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+ 
+        .back-top a {
+            color: #8b1a4a;
+            text-decoration: none;
+            border: 1px solid #c0395e;
+            padding: 8px 20px;
+            border-radius: 20px;
+            transition: background 0.2s, color 0.2s;
+        }
+ 
+        .back-top a:hover {
+            background: #8b1a4a;
+            color: white;
+        }
+
+         /* ── Navigation Bar ── */
+        nav {
+            background-color: #8b1a4a;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+ 
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 28px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+ 
+        nav ul li a:hover {
+            background-color: #ff217d;
+        }

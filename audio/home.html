@@ -1,0 +1,252 @@
+<html>
+    <head>
+        <title>Homepage</title>
+    </head>
+    <link rel="stylesheet" href="style.css">
+    <style>
+         * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #ffb6c1;
+        }
+
+         /* ── Hero Section ── */
+        .hero {
+            padding: 70px 20px 50px;
+            background-color: #fff0f5;
+            border-bottom: 3px solid #f9c0d0;
+        }
+ 
+        .hero-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            max-width: 900px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+ 
+        .hero-photo {
+            width: 180px;
+            height: 180Spx;
+            border: 5px solid #ff217d;
+            box-shadow: 0 4px 20px rgba(255, 33, 125, 0.3);
+        }
+ 
+        .hero-text {
+            text-align: left;
+        }
+ 
+        .hero-text .greeting {
+            font-size: 15px;
+            color: #ff217d;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+ 
+        .hero-text h1 {
+            font-size: 42px;
+            color: #8b1a4a;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+ 
+        .hero-text .tagline {
+            font-size: 16px;
+            color: #7a7a7a;
+            font-style: italic;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+ 
+        .btn-primary {
+            background-color: #ff217d;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: inline-block;
+            transition: background 0.3s, transform 0.2s;
+        }
+ 
+        .btn-primary:hover {
+            background-color: #8b1a4a;
+            transform: translateY(-2px);
+        }
+
+         /* ── Quick About ── */
+        .about-strip {
+            background-color: #fff;
+            padding: 45px 30px;
+            border-bottom: 3px solid #f9c0d0;
+        }
+ 
+        .about-strip h2 {
+            color: #8b1a4a;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+ 
+        .about-strip p {
+            color: #4a4a4a;
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 650px;
+            margin: 0 auto 20px;
+        }
+ 
+        /* ── Page Cards ── */
+        .pages-section {
+            padding: 50px 30px;
+            background-color: #fff0f5;
+        }
+ 
+        .pages-section h2 {
+            color: #8b1a4a;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+ 
+        .cards-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+ 
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px 24px;
+            width: 170px;
+            box-shadow: 0 4px 15px rgba(139, 26, 74, 0.1);
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 2px solid #f9c0d0;
+        }
+ 
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 25px rgba(255, 33, 125, 0.25);
+            border-color: #ff217d;
+        }
+ 
+        .card .card-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+            display: block;
+        }
+ 
+        .card .card-title {
+            color: #8b1a4a;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+ 
+        .card .card-desc {
+            color: #999;
+            font-size: 12px;
+            margin-top: 6px;
+            line-height: 1.5;
+        }
+
+        
+ 
+    </style>
+    
+    <body>
+        <div class="header">
+            <h1><marquee>&#127809;WELCOME TO MY PAGE&#127809;</marquee></h1>
+        </div>
+
+         <nav>
+            <ul>
+                <li><a href="home.html" target="_self">&#127969;Home</a></li>
+                <li><a href="biodata.html" target="_blank">&#129493;About Me</a></li>
+                <li><a href="education.html" target="_blank">&#128214;Educations</a></li>
+                <li><a href="friend.html" target="_blank">&#128109;Friends</a></li>
+                <li><a href="gallery.html" target="_blank">&#128248;Gallery</a></li>
+                <li><a href="placed.html" target="_blank">&#9978;Place</a></li>
+            </ul>
+        </nav>
+
+      <section class="hero">
+        <div class="hero-inner">
+        <div class="hero-photo-placeholder"><img src="pictures/hanani 3.jpeg" width="150"></div>
+            <div class="hero-text">
+            <p>&#127804; Get to know me better &#127804;</p>
+            <h1>Hi, I'm [Hanani]!</h1>
+            <p>A students who loves exploring new things,<br>making memories, cherishing every friendship, and enjoy with family.&#127775;</p>
+            <a href="biodata.html" target="_blank" class="btn-primary">My Story</a>
+            </div>
+        </div>
+     </section>
+
+      <section class="about-strip">
+        <h2>&#128147; A Little About Me &#128147;</h2>
+        <p>
+            A student, a dreamer, and a lifelong learner. 
+            I really enjoy discovering new places,spending time with friends and family, and collecting beautiful memories along the way. 
+            I love my life ! So, this website is a litte window into my world - feel free to look around!
+        </p>
+        <a href="biodata.html" target="_blank" class="btn.primary">Read Detail About Me &#8594; </a>
+      </section>
+
+        <section class="pages-section">
+            <h2>&#128205; Explore My Pages &#128205;</h2>
+            <div class="cards-grid">
+                <a href="biodata.html" target="_blank" class="card">
+                    <span class="card-icon">&#129493;</span>
+                    <div class="card-title">About Me</div>
+                    <div class="card-desc">My biodata & personal info</div>
+                </a>
+                <a href="education.html" target="_blank" class="card">
+                    <span class="card-icon">&#128214;</span>
+                    <div class="card-title">Education</div>
+                    <div class="card-desc">My academic journey</div>
+                </a>
+                <a href="friend.html"  target="_blank"class="card">
+                    <span class="card-icon">&#128109;</span>
+                    <div class="card-title">Friends</div>
+                    <div class="card-desc">My best friends forever</div>
+                </a>
+                <a href="gallery.html" target="_blank" class="card">
+                    <span class="card-icon">&#128248;</span>
+                    <div class="card-title">Gallery</div>
+                    <div class="card-desc">Photos & memories</div>
+                </a>
+                <a href="placed.html" target="_blank" class="card">
+                    <span class="card-icon">&#9978;</span>
+                    <div class="card-title">Place</div>
+                    <div class="card-desc">Places I've visited</div>
+                </a>
+            </div>
+        </section>
+
+        
+        <footer>
+             <footer>
+                &copy; GET TO KNOW ME BETTER &nbsp;|&nbsp; MADE WITH &#9825
+            </footer>
+        </footer>
+    </body>
+</html>

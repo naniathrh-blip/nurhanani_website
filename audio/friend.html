@@ -1,0 +1,213 @@
+<hmtl>
+    <head>
+        <title>Friends</title>
+    </head>
+
+    <link rel="stylesheet" href="style.css">
+        <style>
+         * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            text-align: center;
+        }
+        h4{
+            text-align: justify;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+ 
+        /* ── Navigation Bar ── */
+        nav {
+            background-color: #8b1a4a;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+ 
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 28px;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+ 
+        nav ul li a:hover {
+            background-color: #ff217d;
+        }
+
+        /* ── Text side ── */
+        .text-side {
+            flex: 1;
+        }
+ 
+        .text-side h2 {
+            font-size: 20px;
+            color: #8b1a4a;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+ 
+        .text-side p {
+            font-size: 15px;
+            line-height: 1.9;
+            text-align: justify;
+            color: #4a4a4a;
+            margin-bottom: 18px;
+            font-family: Arial, sans-serif;
+        }
+
+         .friends-names {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 24px 0;
+        }
+ 
+        .name-badge {
+            background: #ff217d;
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* ── Main layout: text left, slideshow right ── */
+        .main-content {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 30px;
+        }
+
+         /* ── Image stack on the right ── */
+        .image-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex-shrink: 0;
+        }
+ 
+        .image-stack img {
+            width: 380px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(139, 26, 74, 0.2);
+            
+        }
+        
+        /*Get from W3School*/ /*Hover over the image*/
+            .image-stack img:hover{
+            animation: shake 0.5s;
+            animation-iteration-count: infinite;}
+
+        @keyframes shake {
+        0% { transform: translate(1px, 1px) rotate(0deg); }
+        10% { transform: translate(-1px, -2px) rotate(-1deg); }
+        20% { transform: translate(-3px, 0px) rotate(1deg); }
+        30% { transform: translate(3px, 2px) rotate(0deg); }
+        40% { transform: translate(1px, -1px) rotate(1deg); }
+        50% { transform: translate(-1px, 2px) rotate(-1deg); }
+        60% { transform: translate(-3px, 1px) rotate(0deg); }
+        70% { transform: translate(3px, 1px) rotate(-1deg); }
+        80% { transform: translate(-1px, -1px) rotate(1deg); }
+        90% { transform: translate(1px, 2px) rotate(0deg); }
+        100% { transform: translate(1px, -2px) rotate(-1deg); }
+        }
+    </style>
+    <body>
+        <a name="top"></a>
+        <nav>
+            <ul>
+                <li><a href="home.html" target="_blank">&#127969;Home</a></li>
+                <li><a href="biodata.html" target="_blank">&#129493;About Me</a></li>
+                <li><a href="education.html" target="_blank">&#128214;Educations</a></li>
+                <li><a href="friend.html" target="_self">&#128109;Friends</a></li>
+                <li><a href="gallery.html" target="_blank">&#128248;Gallery</a></li>
+                <li><a href="placed.html" target="_blank">&#9978;Place</a></li>
+            </ul>
+        </nav>
+        <div class="header">
+        <h1>&#128150;MY BEST FRIENDS&#128150;</h1>
+        <p>"Not sisters by blood, but sisters by heart."</p>
+        </div>
+
+        <div class="main-content">
+            <div class="text-side">
+                <h2>About My Friends</h2>
+            
+        
+            <font face="Arial">
+            <p>Best Friends is not merely a companion for good times, but an irreplaceable anchor in the storms of life.
+            A true best friends offers an unconditional support, honest counsel, and a safe space to express feelings.
+            Apart from that, having a best friends also one of the best part in my life. I got to explore new things with them,
+            food hunting together, and enjoy each other presence.
+            </p>
+
+            <p>Some people have only one best friends but I have three best friends that always by my side.</p>
+                <div class="friends-names">
+                <a href="pictures/shahira.jpeg"><span class="name-badge">&#129493 Shahira</span></a>
+                <a href="pictures/aina.jpeg"><span class="name-badge">&#129493 Aina</span></a>
+                <a href="pictures/adiela.jpeg"><span class="name-badge">&#129493 Adiela</span></a>
+                </div> 
+            <p>We have known each others since our secondary school. They also always help through thick and thin. We also
+            like to a different kind of activities together like hiking. Spend time with them,always make me happy and enjoy every moment 
+            that we have. They also a good listener and person that always give a really valuable and sincere advice. My best friends offers a shoulder
+            I can cry on and a hand taht will lift me back up. Moreover, I can just be myself without being fake. I wish our friendship can last long forever 
+            because they already become a permanent part who I am now.
+            </p>
+            
+            <p>Lastly, time, distance, and life changes may test the bond, but a true friendship weathers every storm becuse it is built on a foundation of trust,
+            love, and mutual respect. A deep and genuine friendship is so rare, so irreplaceable, that the heart naturally clings to it and hopes its 
+            never fades. 
+            </p>    
+            </font>
+            </div>
+
+            
+            <div class="image-stack" id="gallery">
+            <a href="pictures/bf 6.jpeg"><img src="pictures/bf 6.jpeg" alt="Me&Best Friends"></a>
+            <a href="pictures/bf 3.jpeg"><img src="pictures/bf 3.jpeg" alt="Friends Photo"></a>
+            </div></div>
+        </div>
+
+        <audio controls>
+                <source src="audio/audio/Sahabat.mp3" type="audio/ogg">
+                <source src="audio/audio/Sahabat.mp3" type="audio/mpeg">
+                Your browser does not support the audio element
+            </audio>
+
+         
+            <div class="back-top">
+                <a href="#top">&#8673; Back to Top</a>
+            </div>
+            
+    
+       <footer>
+            &copy; MY BESTFRIENDS &nbsp;|&nbsp; TILL JANNAH &#9825
+         </footer>
+    </body>
+</hmtl>

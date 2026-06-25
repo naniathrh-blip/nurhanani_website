@@ -1,0 +1,254 @@
+<html>
+    <head>
+        <title>Place</title>
+    </head>
+     <link rel="stylesheet" href="style.css">
+    <style>
+         body
+        {background-image: url(pictures/);}
+
+        table,tr,td,th
+           {
+            border: 1px solid black;
+            border-collapse: collapse;
+            background-color: pink;
+           }
+        
+         /* ── Malaysia Map Section ── */
+        .map-section {
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+ 
+        .map-section p {
+            font-size: 16px;
+            color: #8b1a4a;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            font-family: Arial, sans-serif;
+        }
+ 
+        .map-section img {
+
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(139,26,74,0.15);
+        }
+
+         /* ── Section label ── */
+        .section-label {
+            text-align: center;
+            font-size: 18px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #8b1a4a;
+            margin: 30px 0 20px;
+            font-family: Arial, sans-serif;
+        }
+ 
+        .section-label::before,
+        .section-label::after {
+            content: ' ── ';
+            color: #e8a0b0;
+        }
+
+        /* ── State tables ── */
+        .state-table {
+            width: 55%;
+            margin: 0 auto 30px auto;   /* centers each table */
+            border-collapse: collapse;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(139,26,74,0.15);
+        }
+ 
+        .state-table th {
+            background: linear-gradient(135deg, #8b1a4a, #c0395e);
+            color: white;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            letter-spacing: 4px;
+            padding: 14px;
+            text-align: center;
+            border: none;
+        }
+ 
+        .state-table .map-cell {
+            text-align: center;
+            padding: 16px;
+            background-color: #fdf6f0;
+            border: 1px solid #f0d0dc;
+        }
+ 
+        .state-table .map-cell img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+ 
+        .state-table td {
+            background-color: #fff5f8;
+            color: #8b1a4a;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            padding: 10px 20px;
+            border: 1px solid #f0d0dc;
+        }
+ 
+        .state-table td::before {
+            content: ' ♠ ';
+            color: #c0395e;
+            font-size: 20px;
+        }
+ 
+        .state-table tr:hover td {
+            background-color: #fce8f0;
+        }
+
+            .floating-audio {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #fff;
+            padding: 10px 14px;
+            border-radius: 30px;
+            box-shadow: 0 4px 16px rgba(139,26,74,0.25);
+            z-index: 999;
+            border: 2px solid #f0d0dc;
+            }
+
+                 
+    </style> 
+    <body>
+        <a name="top"></a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" target="_blank">&#127969;Home</a></li>
+                <li><a href="biodata.html" target="_self">&#129493;About Me</a></li>
+                <li><a href="education.html" target="_blank">&#128214;Educations</a></li>
+                <li><a href="friend.html" target="_blank">&#128109;Friends</a></li>
+                <li><a href="gallery.html" target="_blank">&#128248;Gallery</a></li>
+                <li><a href="placed.html" target="_blank">&#9978;Placed</a></li>
+            </ul>
+        </nav>
+        
+        <div class="header">
+        <h1><marquee>&#128663;LET'S TOUR WITH ME&#128663;</marquee></h1>
+        <p>"Discovering Malaysia, Creating Memories"</p>
+        </div>
+
+        <div class="map-section">
+        <p>Click on a state to visit</p>
+        <img src="pictures/malaysia-map_new.jpg" usemap="#image-map 1" alt="Malaysia Map">
+        <map name="image-map 1">
+        <area target="_blank" alt="Pahang" title="Pahang" href="https://www.tripadvisor.com/Tourism-g298291-Pahang-Vacations.html" coords="140,169,152,165,165,164,181,162,195,158,203,164,209,171,209,178,208,196,218,197,228,203,233,217,232,226,234,245,240,261,246,272,231,265,217,265,196,245,178,233,160,222,146,197,140,181" shape="poly">
+        <area target="_blank" alt="Kedah" title="Kedah" href="https://www.tripadvisor.com/Tourism-g298281-Kedah-Vacations.html" coords="89,64,99,67,104,73,109,81,115,85,107,92,106,98,104,105,104,111,97,120,92,125,85,108,78,100,77,83,74,73,78,62" shape="poly">
+        <area target="_blank" alt="Perlis" title="Perlis" href="https://www.tripadvisor.com.my/Attractions-g298301-Activities-Perlis.html" coords="75,49,76,56,74,61,70,64,64,66,56,73,44,71,41,64,56,45,45,44,40,48,40,57,64,45" shape="poly">
+        <area target="_blank" alt="Terengganu" title="Terengganu" href="https://www.tripadvisor.com.my/Tourism-g298318-Terengganu-Vacations.html" coords="195,100,202,108,210,111,217,116,223,125,227,134,232,147,237,156,237,175,235,182,230,187,222,183,219,166,209,149,204,152,194,136,190,121,188,110,190,107,194,105" shape="poly">
+        </map>
+        </div>
+
+        <p class="section-label">EXPLORE BY STATE</p>
+    
+        <table class="state-table">
+            <th><font size="6" face="arial" color="white">Pahang</th></font>
+             
+            <tr>
+            <th><img src="pictures/Pahang-Districts-Map.png" usemap="#image-map 2" alt="Pahang Map">
+            <map name="image-map 2">
+            <area target="_blank" alt="Kuantan" title="Kuantan" href="https://www.youtube.com/watch?v=QmfjoYyYR6k" coords="354,170,374,167,391,169,399,182,408,190,421,197,434,199,428,163,441,158,445,190,443,200,439,225,433,234,432,250,432,257,440,262,436,262,410,262,396,262,389,258,377,259,349,251,336,242,325,237,316,231,312,214,346,197,327,198,320,198,350,193,347,179" shape="poly">
+            <area target="_blank" alt="Cameron Highlands" title="Cameron Highlands" href="https://www.youtube.com/watch?v=ccPh13hxnXE" coords="56,73,67,73,73,82,73,93,73,102,77,115,62,119,54,123,48,116,42,108,36,105,31,93,36,81,39,72" shape="poly">
+            <area target="_blank" alt="Temerloh" title="Temerloh" href="https://www.youtube.com/watch?v=B8hgw6nW0JM" coords="181,221,195,219,210,215,217,225,225,227,235,231,241,238,251,250,256,267,258,283,263,298,254,301,249,307,233,309,216,310,202,305,192,310,185,299,180,283,173,273,169,263" shape="poly">
+            </map>
+            </th>
+            </tr>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com/Tourism-g298296-Kuantan_Kuantan_District_Pahang-Vacations.html" target="_blank" tabindex="1">Kuantan</a></td></tr></font>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.wheressharon.com/asia-with-kids/things-to-do-in-cameron-highlands/" target="_blank" tabindex="2">Cameron Highlands</a></td></tr></font>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com/Attractions-g1600871-Activities-Temerloh_District_Temerluh_Pahang.html" target="_blank" tabindex="3">Temerloh</a></td></tr></font>
+                
+        </table> 
+
+        <br>
+        <table class="state-table">
+            <th><font size="6" face="arial" color="white">Kedah</th></font>
+           
+            <tr>
+            <th><img src="pictures/kedah (1).jpg" usemap="#image-map 3" alt="Kedah Map">
+            <map name="image-map 3">
+            <area target="_blank" alt="Sungai Petani" title="Sungai Petani" href="https://www.youtube.com/watch?v=DKE6-ZMWICo" coords="256,356,264,356,270,361,281,365,292,361,301,365,309,366,318,367,327,374,332,378,341,385,344,393,337,396,329,396,313,391,301,389,291,391,285,392,277,389,270,386,262,383,253,386,253,365" shape="poly">
+            <area target="_blank" alt="Alor Setar" title="Alor Setar" href="https://www.youtube.com/shorts/jYTF8rWTcCY" coords="276,194,282,198,299,210,296,222,277,223,270,226,263,213,261,202,257,191" shape="poly">
+            <area target="_blank" alt="Gunung Jerai" title="Gunung Jerai" href="https://www.youtube.com/watch?v=25he2eg8t_o" coords="269,248,280,250,288,263,288,269,290,276,306,292,318,285,326,290,321,295,322,302,313,285,335,291,354,300,349,301,346,317,320,316,316,325,299,333,286,308,271,332,260,332,260,288,260,267,258,250" shape="poly">
+            </map>
+            </th>
+            </tr>
+                
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com.my/Tourism-g670110-Sungai_Petani_Kuala_Muda_District_Kedah-Vacations.html" target="_blank" tabindex="4">Sungai Petani</a></tr></td></font>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com.my/Attractions-g298282-Activities-Alor_Setar_Kota_Setar_District_Kedah.htm" target="_blank" tabindex="5">Alor Setar</a></tr></td></font>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://ms.wikipedia.org/wiki/Gunung_Jerai" target="_blank" tabindex="6">Gunung Jerai</a></tr></td></font>
+            </table>
+
+            <br>
+
+            <table class="state-table">
+            <th><font size="6" face="arial" color="white">Perlis</th></font>
+            <tr>
+            <th><img src="pictures/perlis (1).jpg" usemap="#image-map 4" alt="Perlis Map">
+            <map name="image-map 4">
+            <area target="_blank" alt="Padang Besar" title="Padang Besar" href="https://www.youtube.com/watch?v=sErvrZQcbvY" coords="123,172,321,275" shape="rect">
+            <area target="_blank" alt="Kangar" title="Kangar" href="https://www.youtube.com/watch?v=lr12j-5UScs" coords="125,362,48" shape="circle">
+            <area target="_blank" alt="Arau" title="Arau" href="https://www.youtube.com/watch?v=9CFVXJ6oems" coords="194,385,187,403,173,417,163,430,147,450,146,465,110,508,136,555,185,485,214,465,236,446,262,402,240,378,201,368,199,374" shape="poly">
+            </map>  
+            </th>
+            </tr> 
+
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com.my/Attractions-g677303-Activities-Padang_Besar_Perlis.html" target="_blank" tabindex="7">Padang Besar</a></tr></td></font> 
+                <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com.my/Attractions-g677302-Activities-Kangar_Perlis.html" target="_blank" tabindex="8">Kangar</a></tr></td></font>
+                <tr><td><font size="5" color=" #cc0052"><a href="https://ms.wikipedia.org/wiki/Arau" target="_blank" tabindex="9">Arau</a></tr></td></font>
+            </table>    
+
+            <br>
+
+            <table class="state-table">
+            <th><font size="6" face="arial" color="white">Terengganu</th></font>
+            <tr>
+            <th><img src="pictures/terengganu (1).png" usemap="#image-map 5" alt="Terengganu Map">
+            <map name="image-map 5">
+            <area target="_blank" alt="Besut" title="Besut" href="https://www.youtube.com/watch?v=K7nxIhDh5MI" coords="271,70,279,75,292,91,288,85,302,103,300,119,297,132,289,142,290,155,281,171,284,180,282,203,274,201,269,210,255,205,244,188,247,161,245,133,246,114,260,89" shape="poly">
+            <area target="_blank" alt="Kuala Terengganu" title="Kuala Terengganu" href="https://www.youtube.com/watch?v=XsI8myE4Fuo" coords="374,167,383,178,387,187,399,196,397,203,403,218,406,229,405,238,391,228,383,246,362,235,355,213,356,186" shape="poly">
+            </map>
+            </th>
+            </tr>
+                
+                    <tr><td><font size="5" color=" #cc0052"><a href="https://www.tripadvisor.com/Tourism-g298320-Kuala_Terengganu_Terengganu-Vacations.html" target="_blank" tabindex="10">Besut</a></tr></td></font>
+                    <tr><td><font size="5" color=" #cc0052"><a href="https://www.melancong.com.my/tempat-menarik-di-besut/" target="_blank" tabindex="11">Kuala Terengganu</a></tr></td></font>
+                
+            </table>
+
+        <div class="floating-audio">
+        <audio controls>
+                <source src="audio/audio/The Hunts - Life Is Good.mp3" type="audio/ogg">
+                <source src="audio/audio/The Hunts - Life Is Good.mp3" type="audio/mpeg">
+                Your browser does not support the audio element
+           </audio>
+        </div> 
+       
+            <div class="back-top">
+                <a href="#top">&#8673; Back to Top</a>
+            </div>
+
+          <ul class="pagination">
+            <li><a href="gallery.html">&laquo;</a></li>
+            <li><a href="index.html">1</a></li>
+            <li><a href="biodata.html">2</a></li>
+            <li><a href="education.html">3</a></li>
+            <li><a href="friend.html">4</a></li>
+            <li><a href="gallery.html">5</a></li>
+            <li><a href="placed.html">6</a></li>
+            <li><a href="#">&raquo;</a></li>
+          </ul>
+            
+            <footer>
+                &copy; LET'S TOUR WITH ME &nbsp;|&nbsp; VISIT MALAYSIA &#9825
+            </footer>
+    </body>
+</html>
